@@ -18,12 +18,43 @@
 
 I build web apps end to end — React frontends, Node.js APIs, MongoDB data models — and I care most about the parts after the happy path: payments, permissions, refunds and error handling.
 
-## 🔭 What I'm building
+## ⭐ Featured Projects
 
-- **DevHire AI** — an AI career platform with resume builder, ATS checker, mock interviews and job tracker. Next.js, TypeScript, Tailwind CSS, MongoDB, Redis, Gemini API.
-- **[PlotPerfect](https://plotperfect-frontend.vercel.app/)** — a live real-estate finder with listings, search filters and role-based access for buyers, owners and agents. MERN stack.
-- [Savora](https://savorafeast.lovable.app) — food discovery and delivery experience with a curated, scrollable dish feed designed to remove decision fatigue.
-- [NOVY](https://novyflex.lovable.app) — premium streetwear storefront for small-batch, heavyweight pieces from India.
+### DevHire AI
+AI-powered career platform for job seekers, from resume to interview.
+
+- Resume builder with ATS checker to help tailor applications
+- Mock interviews and a job tracker to manage the search end to end
+- Redis caching and Gemini API powering the AI features
+
+**Tech:** Next.js · TypeScript · Tailwind CSS · MongoDB · Redis · Gemini API
+
+### PlotPerfect
+Live real-estate finder for browsing homes and connecting with the people behind them.
+
+- Property listings with search filters
+- Role-based access for buyers, owners and agents
+- Property enquiries and CRUD flows in a responsive interface
+
+**Tech:** React · Node.js · Express.js · MongoDB · [Live Demo](https://plotperfect-frontend.vercel.app/)
+
+### Savora
+Food discovery and delivery experience designed to remove decision fatigue.
+
+- Curated, scrollable dish feed for quick discovery
+- Trending picks in an endless-scroll layout
+- Dish cards showing ratings and delivery ETA
+
+**Tech:** Frontend UI · [Live Demo](https://savorafeast.lovable.app)
+
+### NOVY
+Premium streetwear storefront for small-batch, heavyweight pieces from India.
+
+- Small-batch drop storefront for limited pieces
+- Free shipping and returns information up front
+- Early-access signup for upcoming drops
+
+**Tech:** Frontend UI · [Live Demo](https://novyflex.lovable.app)
 
 ## 💼 Experience
 
