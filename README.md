@@ -22,6 +22,8 @@ I build web apps end to end — React frontends, Node.js APIs, MongoDB data mode
 
 - **DevHire AI** — an AI career platform with resume builder, ATS checker, mock interviews and job tracker. Next.js, TypeScript, Tailwind CSS, MongoDB, Redis, Gemini API.
 - **[PlotPerfect](https://plotperfect-frontend.vercel.app/)** — a live real-estate finder with listings, search filters and role-based access for buyers, owners and agents. MERN stack.
+- [Savora](https://savorafeast.lovable.app) — food discovery and delivery experience with a curated, scrollable dish feed designed to remove decision fatigue.
+- [NOVY](https://novyflex.lovable.app) — premium streetwear storefront for small-batch, heavyweight pieces from India.
 
 ## 💼 Experience
 
